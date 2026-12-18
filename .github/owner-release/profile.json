@@ -1,0 +1,8 @@
+{
+  "repository": "NaChoFan/douyuZB",
+  "product": "douyuZB",
+  "initial": "1.0.0",
+  "required": [
+    "douyuZB-.*-ios-simulator\\.zip"
+  ]
+}
